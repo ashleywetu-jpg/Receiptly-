@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "383835760125",
+    "project_id": "receiptly-b91fe",
+    "storage_bucket": "receiptly-b91fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383835760125:android:5fca353cbdb978053ba594",
+        "android_client_info": {
+          "package_name": "com.ashley.receiptly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCLPZT_KPWdWq8XdbEGW1-14lgVL0_sE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
